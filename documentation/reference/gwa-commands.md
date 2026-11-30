@@ -6,6 +6,19 @@ title: GWA CLI Commands
 
 GWA command line interface (CLI) helps manage gateway resources in a declarative fashion.
 
+## Global flags
+
+These flags work with every command.
+
+| Flag | Description |
+| ----- | ------ |
+| `-D, --debug` | Print debug information to stdout when the command has exited |
+| `--gateway string` | Assign the Gateway (ID) you would like to use |
+| `--host string` | Set the default host to use for the API |
+| `--scheme string` | Use to override default https |
+
+
+
 ## apply
 
 **Usage:** `gwa apply [flags]`
