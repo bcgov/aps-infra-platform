@@ -326,6 +326,26 @@ Use root-relative links to support documents moving around without breaking link
 | -- | ----- |
 | `[Tutorial](/tutorials/quick-start.md)` (even if linking from another page in `/tutorials`) | `[Tutorial](quick-start.md)` or `[Tutorial](../quick-start.md)` |
 
+Link to pages on this site by their Markdown file, never by their DevHub URL.
+
+| Do | Don't |
+| -- | ----- |
+| `[gwa CLI install](/how-to/gwa-install.md)` | `[gwa CLI install](https://developer.gov.bc.ca/docs/default/component/aps-infra-platform-docs/how-to/gwa-install/)` |
+
+Link to other TechDocs sites on DevHub with a path that starts at
+`/docs/default/component/`, without the host. The same link then works on the
+DevHub dev, test, and production sites, so readers stay on the site they
+started on.
+
+Write these as reference-style links, with the link definition at the bottom of
+the page. The `ezlinks` plugin treats an inline link starting with `/` as a page
+on this site and rewrites it into a broken relative link, but it leaves
+reference-style links alone.
+
+| Do | Don't |
+| -- | ----- |
+| `[Secure Data Exchange][sdx-docs]`, with `[sdx-docs]: /docs/default/component/secure-data-exchange-techdocs/` at the bottom of the page | `[Secure Data Exchange](https://developer.gov.bc.ca/docs/default/component/secure-data-exchange-techdocs/)` or `[Secure Data Exchange](/docs/default/component/secure-data-exchange-techdocs/)` |
+
 ### Lists
 
 - End each item in a list with a period if one or more items in the list are

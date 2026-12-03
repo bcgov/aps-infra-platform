@@ -29,7 +29,7 @@ Use cases:
 
 ### OpenAPI Specification
 
-An OpenAPI specification must be created following the [SDX API standard](https://developer.gov.bc.ca/docs/default/component/sdx-api-standards-techdocs).
+An OpenAPI specification must be created following the [SDX API standard][sdx-api-standard].
 
 ### Resource Scopes
 
@@ -223,3 +223,5 @@ After a service is deleted, the same service name can be used again.
 ## Next steps
 
 - [Connecting a Service](/how-to/sdx-connections.md)
+
+[sdx-api-standard]: /docs/default/component/sdx-api-standards-techdocs/
