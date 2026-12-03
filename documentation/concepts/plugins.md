@@ -37,7 +37,7 @@ services, check out the following resources:
 
 How-to Guides
 
-- [Common Controls](how-to/COMMON-CONFIG.md)
+- [Common Controls](/how-to/COMMON-CONFIG.md)
 
 Reference
 

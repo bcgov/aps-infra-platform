@@ -2,6 +2,10 @@
 title: Welcome
 ---
 
+!!! note "Secure Data Exchange documentation has moved"
+    Secure Data Exchange (SDX) is now Peer-to-Peer (P2P), and its docs are now
+    in the [Peer-to-Peer documentation](/docs/default/component/secure-data-exchange-techdocs/).
+
 The API Program Services (APS) team provides two common components to support
 API management and discovery: the API Services Portal and the API Directory.
 

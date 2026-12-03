@@ -20,7 +20,6 @@ nav:
           - "how-to/upstream-services.md"
           - "how-to/private-route.md"
           - "how-to/custom-domain.md"
-          - "how-to/gateway-patterns.md"
       - Protect a Gateway Service:
           - "how-to/COMMON-CONFIG.md"
           - "how-to/kong-api-key.md"
@@ -41,14 +40,6 @@ nav:
           - "how-to/prom-query.md"
       - "how-to/keycloak-rbac.md"
       - "how-to/prod-checklist.md"
-      - Secure Data Exchange:
-          - "how-to/sdx-org-onboarding.md"
-          - "how-to/sdx-edge-runtime-groups.md"
-          - "how-to/sdx-org-signing.md"
-          - "how-to/sdx-subsystems.md"
-          - "how-to/sdx-services.md"
-          - "how-to/sdx-connections.md"
-          - "how-to/sdx-connection-resources.md"
   - Concepts:
       - "concepts/api-directory.md"
       - "concepts/services.md"
@@ -56,10 +47,8 @@ nav:
       - "concepts/plugins.md"
       - "concepts/protect-api.md"
       - "concepts/geo-redundancy.md"
-      - "concepts/secure-data-exchange.md"
   - Reference:
       - "reference/gwa-commands.md"
-      - "reference/restish-cli.md"
       - Plugins:
           - "reference/plugins/AVAILABLE-PLUGINS.md"
           - "reference/plugins/acl.md"
@@ -78,18 +67,17 @@ nav:
       - "reference/releases/index.md"
       - "reference/SSL.md"
       - "reference/presentations.md"
-      - "reference/sdx/releases/index.md"
-      - "reference/sdx/data-access-protocol.md"
-      - "reference/sdx/p2p-routing-contract.md"
-      - "reference/sdx/environments.md"
   - Contribute:
       - "contribute/style-guide.md"
   - "external-resources.md"
 
 plugins:
   - techdocs-core
-  - ezlinks
   - git-revision-date-localized
+
+validation:
+  links:
+    absolute_links: relative_to_docs
 
 markdown_extensions:
   - toc:
