@@ -74,8 +74,11 @@ nav:
 
 plugins:
   - techdocs-core
-  - ezlinks
   - git-revision-date-localized
+
+validation:
+  links:
+    absolute_links: relative_to_docs
 
 markdown_extensions:
   - toc:
