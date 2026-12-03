@@ -58,9 +58,14 @@ parameters:
 
 ### `sdx-runtime-group.r1`
 
+Use this pattern to set up a Peer-to-Peer (P2P) Edge Runtime Group. For the
+full steps, see [Install an Edge Runtime Group][p2p-erg].
+
 ```yaml
 pattern: sdx-runtime-group.r1
 parameters:
   gateway_id: gw-01833
   runtime_group_name: <NAME>
 ```
+
+[p2p-erg]: /docs/default/component/secure-data-exchange-techdocs/getting-started-with-p2p/setup-and-management/install-an-edge-runtime-group/
