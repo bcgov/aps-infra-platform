@@ -2,6 +2,19 @@
 title: Using Gateway Patterns
 ---
 
+<!--
+This page is not in the mkdocs.yml nav. The only gateway patterns available
+today are for Peer-to-Peer (P2P, formerly SDX), and those are documented in the
+P2P TechDocs. simple-service.r1 is the only pattern `gwa gateway-pattern`
+accepts, and it is an SDX-style test pattern (sdx.* names, dev-only host, no
+plugins), not one for general use. Add this page back to the nav when
+general-purpose patterns are available.
+-->
+
+!!! note
+    Gateway patterns are currently only available for Peer-to-Peer (P2P,
+    formerly SDX). More general-purpose patterns may be added in the future.
+
 A {{ glossary_tooltip term_id="gateway" }} provides a
 mechanism for isolating groups of resources and can be managed by multiple users
 on a team.
@@ -54,16 +67,4 @@ pattern: simple-service.r1
 parameters:
   service_name: <SERVICE_NAME>
   service_url: "https://httpbun.com"
-```
-
-### `sdx-runtime-group.r1`
-
-Use this pattern to set up a Peer-to-Peer (P2P) Edge Runtime Group. For the
-full steps, see [Install an Edge Runtime Group](/docs/default/component/secure-data-exchange-techdocs/getting-started-with-p2p/setup-and-management/install-an-edge-runtime-group/).
-
-```yaml
-pattern: sdx-runtime-group.r1
-parameters:
-  gateway_id: gw-01833
-  runtime_group_name: <NAME>
 ```
