@@ -25,7 +25,7 @@ If you prefer to run MkDocs directly, instead of inside docker, you can use the 
 ```shell
 python3 -m venv .venv
 source .venv/bin/activate
-pip install mkdocs mkdocs-techdocs-core mkdocs-ezlinks-plugin mkdocs-git-revision-date-localized-plugin
+pip install mkdocs mkdocs-techdocs-core mkdocs-git-revision-date-localized-plugin
 mkdocs serve -a 0.0.0.0:3000
 ```
 
