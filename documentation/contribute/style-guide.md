@@ -339,7 +339,7 @@ started on.
 
 | Do | Don't |
 | -- | ----- |
-| `[Secure Data Exchange](/docs/default/component/peer-to-peer-techdocs/)` | `[Peer-to-Peer](https://developer.gov.bc.ca/docs/default/component/peer-to-peer-techdocs/)` |
+| `[Peer-to-Peer](/docs/default/component/peer-to-peer-techdocs/)` | `[Peer-to-Peer](https://developer.gov.bc.ca/docs/default/component/peer-to-peer-techdocs/)` |
 
 ### Lists
 
