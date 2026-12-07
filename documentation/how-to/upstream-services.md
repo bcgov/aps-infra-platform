@@ -25,7 +25,7 @@ The following steps are required to configure the Gateway for your API:
 
 #### Service configuration
 
-Specify the OpenShift/Kubernetes service in your [Gateway Service configuration](concepts/gateway-config.md)
+Specify the OpenShift/Kubernetes service in your [Gateway Service configuration](/concepts/gateway-config.md)
 using the following format:
 
 ```yaml
@@ -96,7 +96,7 @@ explained below.
 
 #### Service configuration
 
-Specify the OpenShift/Kubernetes service in your [Gateway Service configuration](concepts/gateway-config.md)
+Specify the OpenShift/Kubernetes service in your [Gateway Service configuration](/concepts/gateway-config.md)
 using the following format:
 
 ```yaml
