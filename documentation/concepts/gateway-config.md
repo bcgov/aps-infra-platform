@@ -143,6 +143,17 @@ For Gateway Services, the configuration is **declarative**:
     ```
     Then publish the configuration using `gwa pg null.yaml`.
 
+    If you use [qualifiers](/how-to/create-gateway-service.md#use-qualifiers-to-separate-environments)
+    (tags like `ns.<gatewayId>.dev`), clear each qualifier first, then clear
+    the rest:
+    ```bash
+    gwa pg null.yaml --qualifier dev
+    gwa pg null.yaml --qualifier prod
+    gwa pg null.yaml
+    ```
+    Running only `gwa pg null.yaml` removes the qualified services and routes
+    from the Gateway, but leaves the platform routing for their hosts in place.
+
 ### Other resource types
 
 For other resource types, such as Product, DraftDataset, or CredentialIssuer:

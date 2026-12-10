@@ -191,6 +191,10 @@ configuration for `dev` Service and Routes only. See [Split configuration by
 environment](/how-to/cicd-integration.md#split-configuration-by-environment) in
 the CI/CD integration guide for more information.
 
+To remove qualified services and routes, publish an empty configuration with
+each qualifier. See [Clearing Gateway Service
+configuration](/concepts/gateway-config.md#gateway-service-configuration).
+
 ## Verify routes
 
 To verify that the Gateway can access the upstream services, run the command
