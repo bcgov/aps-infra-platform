@@ -3,7 +3,7 @@ title: Documentation Style Guide
 ---
 
 <!-- overview -->
-This page gives writing style guidelines for API Program Services documentation.
+This page gives writing style guidelines for API Services Portal documentation.
 These are guidelines, not rules. Use your best judgment, and feel free to
 propose changes to this document in a pull request.
 
@@ -14,7 +14,7 @@ defer to the [Kubernetes documentation styles guides](https://kubernetes.io/docs
 <!-- body -->
 
 !!! Note
-    API Program Services documentation uses [mkdocs](https://www.mkdocs.org/)
+    API Services Portal documentation uses [mkdocs](https://www.mkdocs.org/)
     and the [mkdocs-techdocs-core plugin](https://github.com/backstage/mkdocs-techdocs-core).
     The [Material for mkdocs framework](https://squidfunk.github.io/mkdocs-material/reference/)
     appears to be the best reference for Markdown syntax for the current deployment.
