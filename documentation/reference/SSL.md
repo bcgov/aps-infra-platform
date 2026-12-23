@@ -16,6 +16,26 @@ title: SSL Certificates
 | Sep 16 2026 | Apr 02 2027 | Sep 24 2026 | D2:11:9C:AF:D9:E2:13:23:68:AD:D1:18:88:9E:E3:96 | 597361027E8B |
 | Dec 9 2026  | Jun 25 2027 | Jan 4 2027  | 48:8F:33:49:5D:24:E5:9A:E4:23:62:6F:9E:CC:32:5B | 5A03447903DF    |
 
+## Test the new certificate in advance
+
+Until it is deployed on January 4, 2027, the new certificate is served at
+`https://ssl-preview.api.gov.bc.ca`. It is issued by SwissSign, not Entrust, so
+test from each system that calls your APIs.
+
+Check that your system trusts it:
+
+```
+curl -sS -o /dev/null https://ssl-preview.api.gov.bc.ca && echo TRUSTED
+```
+
+To compare the fingerprint and serial no. with the table above:
+
+```
+export A_HOST=ssl-preview.api.gov.bc.ca
+openssl s_client -connect ${A_HOST}:443 -servername ${A_HOST} < /dev/null 2>/dev/null \
+  | openssl x509 -sha256 -fingerprint -serial -dates -noout
+```
+
 ## Verification
 
 If you would like to verify the SSL endpoint for `*.api.gov.bc.ca`, you can run the following two commands and compare the fingerprint and serial no.
